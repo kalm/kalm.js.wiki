@@ -66,7 +66,7 @@ function send(socket, payload) {}
 
 ```node
 /**
- * Instructs the protocol's client to send a payload
+ * Kills a protocol's client
  * @param {object} client An instance of a Kalm client with the (socket) property
  * @param {function} callback The optional callback method, when the client is down
  */
