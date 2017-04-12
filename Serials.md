@@ -8,6 +8,8 @@ See [this flowchart](https://github.com/kalm/kalm.js/wiki/How-it-works) to see w
 
 Building your own serials is very simple. Serials require these two methods:
 
+### encode
+
 ```node
 /**
  * Transforms an arbitrary payload into it's binary representation
@@ -15,8 +17,9 @@ Building your own serials is very simple. Serials require these two methods:
  * @returns {UInt8Array|Buffer} The Binary representation. The next steps of processing accept both (Buffers) and (UInt8Arrays)
  */
 function encode(payload) {}
-``̀ 
+```
 
+### decode
 
 ```node
 /**
@@ -25,4 +28,4 @@ function encode(payload) {}
  * @returns {?} The original value of the payload before serialization
  */
 function decode(payload) {}
-``̀ 
+```
