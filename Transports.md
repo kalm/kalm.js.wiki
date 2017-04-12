@@ -9,6 +9,8 @@ See [this flowchart](https://github.com/kalm/kalm.js/wiki/How-it-works) to see w
 
 Building your own transport is somewhat easy. You simply need to implement these interfaces:
 
+### Listen
+
 ```node
 /**
  * This starts listening for connections based on the configs and triggers the handlers accordingly
@@ -19,6 +21,8 @@ Building your own transport is somewhat easy. You simply need to implement these
 function listen(handlers, options) {}
 ``̀ 
 
+### Stop
+
 ```node
 /**
  * This attempts to shut down the listener
@@ -27,6 +31,8 @@ function listen(handlers, options) {}
  */
 function stop(server, callback) {}
 ``̀ 
+
+### getOrigin
 
 ```node
 /**
@@ -37,6 +43,8 @@ function stop(server, callback) {}
 function getOrigin(socket) {}
 ``̀ 
 
+### createSocket
+
 ```node
 /**
  * This creates an instance of a client in the protocol layer and returns it
@@ -45,6 +53,8 @@ function getOrigin(socket) {}
  */
 function createSocket(client) {}
 ``̀ 
+
+### attachSocket
 
 ```node
 /**
@@ -55,6 +65,8 @@ function createSocket(client) {}
 function attachSocket(socket, handlers) {}
 ```
 
+### send
+
 ```node
 /**
  * Instructs the protocol's client to send a payload
@@ -63,6 +75,8 @@ function attachSocket(socket, handlers) {}
  */
 function send(socket, payload) {}
 ```
+
+### disconnect
 
 ```node
 /**
