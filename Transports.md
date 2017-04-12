@@ -19,7 +19,7 @@ Building your own transport is somewhat easy. You simply need to implement these
  * @returns {Promise} A promise that resolves with the protocol's listener handle when it is ready
  */
 function listen(handlers, options) {}
-``̀ 
+```
 
 ### Stop
 
@@ -30,7 +30,7 @@ function listen(handlers, options) {}
  * @param {function} callback The optional callback method, when the server is down
  */
 function stop(server, callback) {}
-``̀ 
+```
 
 ### getOrigin
 
@@ -41,7 +41,7 @@ function stop(server, callback) {}
  * @returns {object} An object that includes an 'host' and 'port' property
  */
 function getOrigin(socket) {}
-``̀ 
+```
 
 ### createSocket
 
@@ -52,7 +52,7 @@ function getOrigin(socket) {}
  * @returns {object} An instance of the protocol's client object
  */
 function createSocket(client) {}
-``̀ 
+```
 
 ### attachSocket
 
