@@ -12,4 +12,4 @@ With transport specificities abstracted, developers can focus their time on buil
 
 With congestion control through a high-level Nagle implementation we can reduce bandwidth and hardware requirements tenfold for typical network flows.
 
-Other features, like encryption and session stores and nice bonuses that remove the burden of having to think about security and never sacrifice performance.
+Other features, like encryption and session stores are nice bonuses that remove the burden of having to think about security and never sacrifice performance.
