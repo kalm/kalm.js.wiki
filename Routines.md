@@ -6,4 +6,4 @@ See [this flowchart](https://github.com/kalm/kalm.js/wiki/How-it-works) to see w
 
 ## Custom Routines
 
-You can create your custom routines by following the TS definition [here](https://github.com/kalm/kalm.js/blob/v3.0.0-lerna/types.ts#L77)
+You can follow the TS definition for routines to build your own [here](https://github.com/kalm/kalm.js/blob/v3.0.0-lerna/types.ts#L77)
