@@ -14,4 +14,4 @@ See [this flowchart](https://github.com/kalm/kalm.js/wiki/How-it-works) to see w
 
 ## Custom transports
 
-You can follow the TS definition for transports to build your own [here](https://github.com/kalm/kalm.js/blob/v3.0.0-lerna/types.ts#L84)
+You can follow the TS definition for transports to build your own [here](https://github.com/kalm/kalm.js/blob/master/types.ts#L84)
